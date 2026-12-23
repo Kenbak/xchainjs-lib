@@ -25,7 +25,7 @@ export class ZecblockProvider implements UtxoOnlineDataProvider {
     }
   }
 
-  /** The API refuses broadcasts from web pages and Electron renderers (HTTP 403). */
+  /** HTTP 409 means the network already has the transaction, 502 that the outcome is unknown. */
   async broadcastTx(txHex: string): Promise<TxHash> {
     return await zecblock.broadcastTx({ baseUrl: this.baseUrl, txHex })
   }

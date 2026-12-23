@@ -37,8 +37,8 @@ If Nownodes fails, balances, UTXOs, transaction history, transaction details and
 
 - Confirmed data only. Pending transactions are not included.
 - 600 requests per minute, shared by all clients without a key.
-- Broadcast is refused (HTTP 403) for web pages and Electron renderers, because the API rejects browser origins there. Reads work from any origin. Broadcast works from Node, native apps and browser extensions. A web app needs Nownodes, a Blockbook fallback or its own backend to broadcast.
-- It does not supply the consensus branch ID. Without Nownodes or a Blockbook fallback, transactions are signed with the default branch ID of `@xchainjs/zcash-js`, and the network rejects them if that ID is out of date.
+- Reads and broadcast work from any origin, web pages included. A failed broadcast carries a `code`: HTTP 409 means the network already has the transaction, 400 that the node refused it, 502 that the outcome is unknown.
+- The provider does not supply the consensus branch ID (the API has it, in `/v1/network/blockchain-info`). Without Nownodes or a Blockbook fallback, transactions are signed with the default branch ID of `@xchainjs/zcash-js`, and the network rejects them if that ID is out of date.
 - The queried address or transaction is sent to ZecBlock. To avoid this, pass your own `dataProviders`.
 
 ## Overriding providers

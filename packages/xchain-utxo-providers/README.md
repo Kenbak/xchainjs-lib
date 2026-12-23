@@ -75,7 +75,7 @@ Chains supported:  BTC,BTC-Testnet,BCH,BCH-Testnet
 
 ```
 Website:         https://zecblock.com/docs
-Status:           Complete (confirmed data only, no broadcast from web pages)
+Status:           Complete (confirmed data only)
 FreeTier:         Yes, no API key, 600 reqs/min shared by all clients
 Chains supported: ZEC,ZEC-Testnet
 ```
