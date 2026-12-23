@@ -33,6 +33,14 @@ This package uses the following service providers:
 
 Nownodes rate limits: https://nownodes.io/pricing
 
+If Nownodes fails, balances, UTXOs, transaction history, transaction details and broadcast fall back to [ZecBlock](https://zecblock.com/docs). It needs no API key and is the only default provider for testnet. Its limits:
+
+- Confirmed data only. Pending transactions are not included.
+- 600 requests per minute, shared by all clients without a key.
+- Broadcast is refused (HTTP 403) for web pages and Electron renderers, because the API rejects browser origins there. Reads work from any origin. Broadcast works from Node, native apps and browser extensions. A web app needs Nownodes, a Blockbook fallback or its own backend to broadcast.
+- It does not supply the consensus branch ID. Without Nownodes or a Blockbook fallback, transactions are signed with the default branch ID of `@xchainjs/zcash-js`, and the network rejects them if that ID is out of date.
+- The queried address or transaction is sent to ZecBlock. To avoid this, pass your own `dataProviders`.
+
 ## Overriding providers
 
 You can specify own array of providers, whoch will be executed in array-order, to provide automated failover to the subsequent providers if calls to the first providers fail

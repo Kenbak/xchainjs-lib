@@ -1,0 +1,40 @@
+{
+  "data": {
+    "address": "t1XVXWCvpMgBvUaed4XDqWtgQgJSu1Ghz7F",
+    "basis": "confirmed",
+    "snapshotHeight": 3706032,
+    "snapshotHash": "00000000005c3e311ea323bbbe48fffa9e245f111382b5c5c6ce81d0a0af0adf",
+    "totalCount": 0,
+    "totalValueZat": "0",
+    "utxos": [],
+    "pagination": {
+      "limit": 1,
+      "hasNext": false,
+      "nextCursor": null
+    }
+  },
+  "meta": {
+    "requestId": "1e311a3e-9c63-4ef2-8d06-fb9a230c4648",
+    "network": "mainnet",
+    "generatedAt": "2026-12-23T05:25:45.811Z",
+    "indexedHeight": 3706032,
+    "source": {
+      "indexedHeight": null,
+      "observedAt": null
+    },
+    "cache": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "freshness": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "units": {
+      "authoritativeMonetary": "zatoshi",
+      "authoritativeEncoding": "decimal-string",
+      "zatoshiPerZec": "100000000",
+      "legacyFormattedFields": "field-defined"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "data": {
+    "address": "t1eiZYPXWurGMxFwoTu62531s8fAiExFh88",
+    "balance": "100000",
+    "balanceZat": "100000",
+    "totalReceived": "1273362050",
+    "totalReceivedZat": "1273362050",
+    "totalSent": "1273262050",
+    "totalSentZat": "1273262050",
+    "txCount": 12,
+    "firstSeen": "1744132805",
+    "lastSeen": "1795190651",
+    "firstFunding": {
+      "txid": "601ead82c513ec0b0e125f86ec5ff50d115a0525786e5d10de38a9c95f61b789",
+      "blockTime": 1744132805,
+      "amountZec": 2.6868249,
+      "funderAddress": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+      "funderLabel": null,
+      "isCoinbase": false
+    },
+    "transactions": [
+      {
+        "txid": "becc3ec8a5955d551bf708348f346750d5871037ea1825a5e34ecf992db3794d",
+        "blockHeight": 3593569,
+        "blockTime": "1795190651",
+        "size": 240,
+        "txIndex": 7,
+        "hasSapling": false,
+        "hasOrchard": false,
+        "hasIronwood": false,
+        "hasBonsai": false,
+        "inputValue": 0,
+        "outputValue": 100000,
+        "netChange": 100000,
+        "counterparty": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+        "senderCount": 1,
+        "recipientCount": 1
+      },
+      {
+        "txid": "50db391c3a0830f03067b50c93d26a2f40b842a2c0721c68796de642497c7c27",
+        "blockHeight": 3542913,
+        "blockTime": "1793894729",
+        "size": 210,
+        "txIndex": 2,
+        "hasSapling": false,
+        "hasOrchard": false,
+        "hasIronwood": false,
+        "hasBonsai": false,
+        "inputValue": 30000,
+        "outputValue": 0,
+        "netChange": -30000,
+        "counterparty": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+        "senderCount": 0,
+        "recipientCount": 1
+      },
+      {
+        "txid": "7ad5093f03845839fa16e906a8cd447b597935b3039bc6fa4febe344224b6568",
+        "blockHeight": 3542909,
+        "blockTime": "1793894575",
+        "size": 720,
+        "txIndex": 16,
+        "hasSapling": false,
+        "hasOrchard": false,
+        "hasIronwood": false,
+        "hasBonsai": false,
+        "inputValue": 0,
+        "outputValue": 30000,
+        "netChange": 30000,
+        "counterparty": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+        "senderCount": 1,
+        "recipientCount": 8
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 3,
+      "total": 12,
+      "totalPages": 4,
+      "hasNext": true,
+      "hasPrev": false,
+      "nextCursor": "eyJhIjoidDFlaVpZUFhXdXJHTXhGd29UdTYyNTMxczhmQWlFeEZoODgiLCJsIjozLCJwIjoyLCJuIjoxMiwicyI6eyJoZWlnaHQiOjM3MDYwMzIsImhhc2giOiIwMDAwMDAwMDAwNWMzZTMxMWVhMzIzYmJiZTQ4ZmZmYTllMjQ1ZjExMTM4MmI1YzVjNmNlODFkMGEwYWYwYWRmIn0sImQiOiJuZXh0IiwiYiI6eyJoZWlnaHQiOjM1NDI5MDksImluZGV4IjoxNiwidHhpZCI6IjdhZDUwOTNmMDM4NDU4MzlmYTE2ZTkwNmE4Y2Q0NDdiNTk3OTM1YjMwMzliYzZmYTRmZWJlMzQ0MjI0YjY1NjgifSwidGltZSI6MTc5ODAwMzU0NTk4OH0.ybpDrVCN1uarvpUyBsoTWM6Nd2l4HJY1YyCHD9ojSrY",
+      "prevCursor": null,
+      "lastCursor": "eyJhIjoidDFlaVpZUFhXdXJHTXhGd29UdTYyNTMxczhmQWlFeEZoODgiLCJsIjozLCJwIjo0LCJuIjoxMiwicyI6eyJoZWlnaHQiOjM3MDYwMzIsImhhc2giOiIwMDAwMDAwMDAwNWMzZTMxMWVhMzIzYmJiZTQ4ZmZmYTllMjQ1ZjExMTM4MmI1YzVjNmNlODFkMGEwYWYwYWRmIn0sImQiOiJsYXN0IiwidGltZSI6MTc5ODAwMzU0NTk4OH0.ir9o8m6yZOxJf-ajHY-A9m3HMBd41sgQtck_--VOv3E",
+      "snapshotHeight": 3706032
+    }
+  },
+  "meta": {
+    "requestId": "387678cd-b86a-4279-8f33-979fdd5a7941",
+    "network": "mainnet",
+    "generatedAt": "2026-12-23T05:25:45.989Z",
+    "indexedHeight": 3706032,
+    "source": {
+      "indexedHeight": null,
+      "observedAt": null
+    },
+    "cache": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "freshness": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "units": {
+      "authoritativeMonetary": "zatoshi",
+      "authoritativeEncoding": "decimal-string",
+      "zatoshiPerZec": "100000000",
+      "legacyFormattedFields": "field-defined"
+    }
+  }
+}

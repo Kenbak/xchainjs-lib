@@ -1,0 +1,131 @@
+{
+  "data": {
+    "txid": "601ead82c513ec0b0e125f86ec5ff50d115a0525786e5d10de38a9c95f61b789",
+    "blockHeight": "2882577",
+    "blockHash": "000000000029563ed48382c04ea405476c75f3db3deabcc6eac3b4dcd9fa7515",
+    "blockTime": "1744132805",
+    "confirmations": 823456,
+    "isCanonical": true,
+    "status": "confirmed",
+    "confirmationWait": null,
+    "size": 980,
+    "version": 5,
+    "locktime": "0",
+    "expiryHeight": null,
+    "valueBalance": 0,
+    "valueBalanceZat": "0",
+    "valueBalanceSapling": 0,
+    "valueBalanceSaplingZat": "0",
+    "valueBalanceOrchard": 0,
+    "valueBalanceOrchardZat": "0",
+    "valueBalanceIronwood": 0,
+    "valueBalanceIronwoodZat": "0",
+    "valueBalanceSprout": 0,
+    "valueBalanceSproutZat": "0",
+    "fee": 0.0004068,
+    "feeZat": "40680",
+    "zip233AmountZat": null,
+    "totalInput": 12.30027101,
+    "totalInputZat": "1230027101",
+    "totalOutput": 12.29986421,
+    "totalOutputZat": "1229986421",
+    "isCoinbase": false,
+    "hasSapling": false,
+    "hasOrchard": false,
+    "hasIronwood": false,
+    "hasSprout": false,
+    "orchardActions": 0,
+    "ironwoodActions": 0,
+    "saplingSpendCount": 0,
+    "saplingOutputCount": 0,
+    "inputs": [
+      {
+        "prev_txid": "4f61ca05e41b155c564ab831619308538b97d733214ff2fd3d0cdc068c886303",
+        "prev_vout": 0,
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "95766509",
+        "vout_index": 0
+      },
+      {
+        "prev_txid": "948c35edb99b30f63b096aa4a735918cd9b6531c555e7a8ce6cdf1c382aadaa9",
+        "prev_vout": 0,
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "39081200",
+        "vout_index": 1
+      },
+      {
+        "prev_txid": "0597a048cb8a134b3673e9c758829fb0684e7c4f95eccaa455eeb6606f239de9",
+        "prev_vout": 0,
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "35494039",
+        "vout_index": 2
+      },
+      {
+        "prev_txid": "e4d39dd189332785e4592cf71e9735f9854c6cf9931e2352ed151033634ebe7d",
+        "prev_vout": 0,
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "15804625",
+        "vout_index": 3
+      },
+      {
+        "prev_txid": "679b4fa08d3dcad0ed4054e1903318e852d5c71c651a49083bafc52f8123411e",
+        "prev_vout": 1,
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "12839186",
+        "vout_index": 4
+      },
+      {
+        "prev_txid": "3855cf9844d671cfa08fbaf8e8c3a2312e96bf76918dc6d1b9a39ef9d079bc8c",
+        "prev_vout": 1,
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "1031041542",
+        "vout_index": 5
+      }
+    ],
+    "outputs": [
+      {
+        "address": "t1eiZYPXWurGMxFwoTu62531s8fAiExFh88",
+        "value": "268682490",
+        "vout_index": 0,
+        "spent": true
+      },
+      {
+        "address": "t1Qfn52D2TGCAC75aBEKiWkozeJgaQsR638",
+        "value": "961303931",
+        "vout_index": 1,
+        "spent": true
+      }
+    ],
+    "inputCount": 6,
+    "outputCount": 2,
+    "coinbaseHex": null,
+    "coinbaseText": null,
+    "bridge": null,
+    "zip318": null,
+    "stakingAction": null
+  },
+  "meta": {
+    "requestId": "9b48a303-24c9-4905-bfc7-3c109b8da791",
+    "network": "mainnet",
+    "generatedAt": "2026-12-23T05:25:46.549Z",
+    "indexedHeight": 3706032,
+    "source": {
+      "indexedHeight": null,
+      "observedAt": null
+    },
+    "cache": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "freshness": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "units": {
+      "authoritativeMonetary": "zatoshi",
+      "authoritativeEncoding": "decimal-string",
+      "zatoshiPerZec": "100000000",
+      "legacyFormattedFields": "field-defined"
+    }
+  }
+}

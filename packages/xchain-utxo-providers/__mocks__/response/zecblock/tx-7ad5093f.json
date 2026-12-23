@@ -1,0 +1,180 @@
+{
+  "data": {
+    "txid": "7ad5093f03845839fa16e906a8cd447b597935b3039bc6fa4febe344224b6568",
+    "blockHeight": "3542909",
+    "blockHash": "00000000004482051659b984091df082a110fbd9897aac4a6c1350370ea303f3",
+    "blockTime": "1793894575",
+    "confirmations": 163124,
+    "isCanonical": true,
+    "status": "confirmed",
+    "confirmationWait": null,
+    "size": 720,
+    "version": 4,
+    "locktime": "0",
+    "expiryHeight": null,
+    "valueBalance": 0,
+    "valueBalanceZat": "0",
+    "valueBalanceSapling": 0,
+    "valueBalanceSaplingZat": "0",
+    "valueBalanceOrchard": 0,
+    "valueBalanceOrchardZat": "0",
+    "valueBalanceIronwood": 0,
+    "valueBalanceIronwoodZat": "0",
+    "valueBalanceSprout": 0,
+    "valueBalanceSproutZat": "0",
+    "fee": 0.0008,
+    "feeZat": "80000",
+    "zip233AmountZat": null,
+    "totalInput": 0.02248917,
+    "totalInputZat": "2248917",
+    "totalOutput": 0.02168917,
+    "totalOutputZat": "2168917",
+    "isCoinbase": false,
+    "hasSapling": false,
+    "hasOrchard": false,
+    "hasIronwood": false,
+    "hasSprout": false,
+    "orchardActions": 0,
+    "ironwoodActions": 0,
+    "saplingSpendCount": 0,
+    "saplingOutputCount": 0,
+    "inputs": [
+      {
+        "prev_txid": "709d1e45cbc955efe9f4b8b5db8663378d4f749a10dbaf7aeff5b8c379da8fb2",
+        "prev_vout": 0,
+        "address": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+        "value": "2248917",
+        "vout_index": 0
+      }
+    ],
+    "outputs": [
+      {
+        "address": "t1eiZYPXWurGMxFwoTu62531s8fAiExFh88",
+        "value": "30000",
+        "vout_index": 0,
+        "spent": true
+      },
+      {
+        "address": "t1cjSu5dFRbmW8LHgxxSMadz7aYH5c8vFrU",
+        "value": "95000",
+        "vout_index": 1,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 2,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 3,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 4,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 5,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 6,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 7,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 8,
+        "spent": true
+      },
+      {
+        "address": "t1dAudAj819vnuhKcu6NY4cpStuiV4ZxaZw",
+        "value": "8000",
+        "vout_index": 9,
+        "spent": true
+      },
+      {
+        "address": "t1LfSXfJ9EmDC95rmRjr8JBCYmi6D6UVGwk",
+        "value": "50000",
+        "vout_index": 10,
+        "spent": true
+      },
+      {
+        "address": "t1dkqbo4rqPKeLigHtKEmscy5SQDUzGny8W",
+        "value": "50000",
+        "vout_index": 11,
+        "spent": true
+      },
+      {
+        "address": "t1VhHGsaSa5WuKviNUPvkPaJ38xfZx5zbdj",
+        "value": "50000",
+        "vout_index": 12,
+        "spent": true
+      },
+      {
+        "address": "t1f8jzwkdEy9XCi3qBsMATH3DsfS85tPeMH",
+        "value": "50000",
+        "vout_index": 13,
+        "spent": true
+      },
+      {
+        "address": "t1JXoahYS7F94CzC7Tzb5kB1AMxtMvgA7Do",
+        "value": "95000",
+        "vout_index": 14,
+        "spent": true
+      },
+      {
+        "address": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+        "value": "1684917",
+        "vout_index": 15,
+        "spent": true
+      }
+    ],
+    "inputCount": 1,
+    "outputCount": 16,
+    "coinbaseHex": null,
+    "coinbaseText": null,
+    "bridge": null,
+    "zip318": null,
+    "stakingAction": null
+  },
+  "meta": {
+    "requestId": "41b02ed3-7ebf-4480-8a23-8f84faf6efb4",
+    "network": "mainnet",
+    "generatedAt": "2026-12-23T05:25:46.360Z",
+    "indexedHeight": 3706032,
+    "source": {
+      "indexedHeight": null,
+      "observedAt": null
+    },
+    "cache": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "freshness": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "units": {
+      "authoritativeMonetary": "zatoshi",
+      "authoritativeEncoding": "decimal-string",
+      "zatoshiPerZec": "100000000",
+      "legacyFormattedFields": "field-defined"
+    }
+  }
+}

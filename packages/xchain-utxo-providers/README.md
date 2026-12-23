@@ -70,3 +70,12 @@ Status:           Complete
 FreeTier:         Yes, rate limit unknown
 Chains supported:  BTC,BTC-Testnet,BCH,BCH-Testnet
 ```
+
+### zecblock
+
+```
+Website:         https://zecblock.com/docs
+Status:           Complete (confirmed data only, no broadcast from web pages)
+FreeTier:         Yes, no API key, 600 reqs/min shared by all clients
+Chains supported: ZEC,ZEC-Testnet
+```

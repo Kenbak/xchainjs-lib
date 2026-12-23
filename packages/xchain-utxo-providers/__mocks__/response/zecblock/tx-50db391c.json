@@ -1,0 +1,90 @@
+{
+  "data": {
+    "txid": "50db391c3a0830f03067b50c93d26a2f40b842a2c0721c68796de642497c7c27",
+    "blockHeight": "3542913",
+    "blockHash": "00000000001fdebd50e6f22ea7fdda30348a3e1a1c9227ab25809cb44fcaa4af",
+    "blockTime": "1793894729",
+    "confirmations": 163120,
+    "isCanonical": true,
+    "status": "confirmed",
+    "confirmationWait": null,
+    "size": 210,
+    "version": 4,
+    "locktime": "0",
+    "expiryHeight": null,
+    "valueBalance": 0,
+    "valueBalanceZat": "0",
+    "valueBalanceSapling": 0,
+    "valueBalanceSaplingZat": "0",
+    "valueBalanceOrchard": 0,
+    "valueBalanceOrchardZat": "0",
+    "valueBalanceIronwood": 0,
+    "valueBalanceIronwoodZat": "0",
+    "valueBalanceSprout": 0,
+    "valueBalanceSproutZat": "0",
+    "fee": 0.0001,
+    "feeZat": "10000",
+    "zip233AmountZat": null,
+    "totalInput": 0.0003,
+    "totalInputZat": "30000",
+    "totalOutput": 0.0002,
+    "totalOutputZat": "20000",
+    "isCoinbase": false,
+    "hasSapling": false,
+    "hasOrchard": false,
+    "hasIronwood": false,
+    "hasSprout": false,
+    "orchardActions": 0,
+    "ironwoodActions": 0,
+    "saplingSpendCount": 0,
+    "saplingOutputCount": 0,
+    "inputs": [
+      {
+        "prev_txid": "7ad5093f03845839fa16e906a8cd447b597935b3039bc6fa4febe344224b6568",
+        "prev_vout": 0,
+        "address": "t1eiZYPXWurGMxFwoTu62531s8fAiExFh88",
+        "value": "30000",
+        "vout_index": 0
+      }
+    ],
+    "outputs": [
+      {
+        "address": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+        "value": "20000",
+        "vout_index": 0,
+        "spent": true
+      }
+    ],
+    "inputCount": 1,
+    "outputCount": 1,
+    "coinbaseHex": null,
+    "coinbaseText": null,
+    "bridge": null,
+    "zip318": null,
+    "stakingAction": null
+  },
+  "meta": {
+    "requestId": "5b881066-fa64-4736-82c2-4a5793152c9b",
+    "network": "mainnet",
+    "generatedAt": "2026-12-23T05:25:46.162Z",
+    "indexedHeight": 3706032,
+    "source": {
+      "indexedHeight": null,
+      "observedAt": null
+    },
+    "cache": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "freshness": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "units": {
+      "authoritativeMonetary": "zatoshi",
+      "authoritativeEncoding": "decimal-string",
+      "zatoshiPerZec": "100000000",
+      "legacyFormattedFields": "field-defined"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "data": {
+    "address": "t1aVCAJMxUNLNAJFPmbLfZWkPWopf8aMyu9",
+    "basis": "confirmed",
+    "snapshotHeight": 3706032,
+    "snapshotHash": "00000000005c3e311ea323bbbe48fffa9e245f111382b5c5c6ce81d0a0af0adf",
+    "totalCount": 27,
+    "totalValueZat": "535390",
+    "utxos": [
+      {
+        "txid": "878d7eabb64e614532e2d578192549eefa4b2286898f3d8f332126492fb53888",
+        "vout": 0,
+        "valueZat": "10000",
+        "height": 3543014,
+        "confirmations": 163019,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      },
+      {
+        "txid": "8865fb2c7759e6c521dad1526f8210cd6072f53f91814dbd8fa6c08d94990a44",
+        "vout": 0,
+        "valueZat": "10000",
+        "height": 3542947,
+        "confirmations": 163086,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      },
+      {
+        "txid": "8c967623b3ca07ea138d70d5ccb1be1b1a5b4cbeb21c86d3f8ddd68b3f79eb39",
+        "vout": 0,
+        "valueZat": "10000",
+        "height": 3542947,
+        "confirmations": 163086,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      },
+      {
+        "txid": "a04d103579a5cf4daa823ecf4024934ddcf564ac15331230328225a924337fc4",
+        "vout": 0,
+        "valueZat": "10000",
+        "height": 3542947,
+        "confirmations": 163086,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      },
+      {
+        "txid": "b6a6bf63c91f44ba90cf756c9c0056169db17a0f3a5fa45ba1fdf71d31c4b800",
+        "vout": 0,
+        "valueZat": "10000",
+        "height": 3542922,
+        "confirmations": 163111,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      },
+      {
+        "txid": "e510104ba357252433e670344def22a8b04e9e22ae2ea79dea73b8baa5ce778d",
+        "vout": 0,
+        "valueZat": "5000",
+        "height": 3543076,
+        "confirmations": 162957,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      },
+      {
+        "txid": "ffa91a300e4b732f18ff32129eef3a62f1853c054ae30a5631c26f2202c0314a",
+        "vout": 0,
+        "valueZat": "10000",
+        "height": 3542947,
+        "confirmations": 163086,
+        "coinbase": false,
+        "scriptPubKey": "76a914b63d14fda485363a4811c4a08dc1135cabb8bebb88ac",
+        "scriptPubKeySource": "stored"
+      }
+    ],
+    "pagination": {
+      "limit": 20,
+      "hasNext": false,
+      "nextCursor": null
+    }
+  },
+  "meta": {
+    "requestId": "587ef2d2-56f0-4257-b4a4-826f0d29536c",
+    "network": "mainnet",
+    "generatedAt": "2026-12-23T05:25:45.639Z",
+    "indexedHeight": 3706032,
+    "source": {
+      "indexedHeight": null,
+      "observedAt": null
+    },
+    "cache": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "freshness": {
+      "status": "unknown",
+      "ageSeconds": null
+    },
+    "units": {
+      "authoritativeMonetary": "zatoshi",
+      "authoritativeEncoding": "decimal-string",
+      "zatoshiPerZec": "100000000",
+      "legacyFormattedFields": "field-defined"
+    }
+  }
+}

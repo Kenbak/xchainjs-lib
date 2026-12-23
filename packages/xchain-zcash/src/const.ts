@@ -1,6 +1,6 @@
 import { ExplorerProvider, Network } from '@xchainjs/xchain-client'
 import { Asset, AssetType } from '@xchainjs/xchain-util'
-import { NownodesProvider, UtxoOnlineDataProviders } from '@xchainjs/xchain-utxo-providers'
+import { NownodesProvider, UtxoOnlineDataProviders, ZecblockProvider } from '@xchainjs/xchain-utxo-providers'
 
 export const MIN_TX_FEE = 10000
 
@@ -73,7 +73,22 @@ export const FallbackBlockbookProviders: UtxoOnlineDataProviders | undefined = f
     }
   : undefined
 
-/** Primary nownodes, then the optional fallback. Round-robin uses the fallback only if nownodes fails. */
+const mainnetZecblockProvider = new ZecblockProvider('https://api.zecblock.com/v1', ZECChain, AssetZEC, ZEC_DECIMAL)
+const testnetZecblockProvider = new ZecblockProvider(
+  'https://api.testnet.zecblock.com/v1',
+  ZECChain,
+  AssetZEC,
+  ZEC_DECIMAL,
+)
+
+/** Keyless and confirmed data only. All keyless clients share one rate limit, so keep it behind a keyed provider. */
+export const ZecblockProviders: UtxoOnlineDataProviders = {
+  [Network.Testnet]: testnetZecblockProvider,
+  [Network.Stagenet]: mainnetZecblockProvider,
+  [Network.Mainnet]: mainnetZecblockProvider,
+}
+
+/** Primary nownodes, then the optional Blockbook fallback, then ZecBlock. Each is used only if the previous ones fail. */
 export const zcashDataProviders: UtxoOnlineDataProviders[] = FallbackBlockbookProviders
-  ? [NownodesProviders, FallbackBlockbookProviders]
-  : [NownodesProviders]
+  ? [NownodesProviders, FallbackBlockbookProviders, ZecblockProviders]
+  : [NownodesProviders, ZecblockProviders]
